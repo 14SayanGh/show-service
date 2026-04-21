@@ -1,4 +1,4 @@
-package com.example.demo.entity;
+package com.sayan.show.entity;
 
 import jakarta.persistence.*;
 import java.time.LocalDateTime;

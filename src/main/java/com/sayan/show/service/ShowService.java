@@ -1,8 +1,7 @@
-package com.example.demo.service;
+package com.sayan.show.service;
 
-import com.example.demo.dto.ShowResponseDTO;
-import com.example.demo.entity.Show;
-import com.example.demo.repository.ShowRepository;
+import com.sayan.show.dto.ShowResponseDTO;
+import com.sayan.show.repository.ShowRepository;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.*;

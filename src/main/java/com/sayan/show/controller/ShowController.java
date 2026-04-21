@@ -1,8 +1,8 @@
-package com.example.demo.controller;
+package com.sayan.show.controller;
 
-import com.example.demo.dto.ShowRequestDTO;
-import com.example.demo.dto.ShowResponseDTO;
-import com.example.demo.service.ShowService;
+import com.sayan.show.dto.ShowRequestDTO;
+import com.sayan.show.dto.ShowResponseDTO;
+import com.sayan.show.service.ShowService;
 
 import jakarta.validation.Valid;
 
